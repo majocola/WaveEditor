@@ -2,7 +2,7 @@
 
 An audio editor that runs **completely in the browser** – cutting, effects, and exporting. Everything stays on your computer; nothing is ever uploaded. The entire app is contained in **a single `index.html` file** (HTML + CSS + JavaScript in one file, zero external dependencies).
 
-https://github.com/majocola/WaveEditor/blob/main/screenshot.png
+![Alternativtext](screenshot.png)
 
 ## Usage
 
